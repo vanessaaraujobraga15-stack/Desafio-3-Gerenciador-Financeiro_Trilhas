@@ -4,7 +4,7 @@
     - Trilha: Desemvolvimento_Mobile_Desafio 3
 
         Descrição do Projeto
-        O Finanças CLI é um sistema de controle financeiro pessoal desenvolvido em Dart para execução no terminal. Ele permite registrar receitas e despesas em memória, consultar e filtrar histórico de lançamentos, remover registros incorretos e gerar um resumo financeiro consolidado com cálculo de saldo e agrupamento de despesas por categoria.
+        O Financial Control é um sistema de controle financeiro pessoal desenvolvido em Dart para execução no terminal. Ele permite registrar receitas e despesas em memória, consultar e filtrar histórico de lançamentos, remover registros incorretos e gerar um resumo financeiro consolidado com cálculo de saldo e agrupamento de despesas por categoria.
 
         Funcionalidades
         - Cadastro de receitas e despesas com identificador único automático, descrição, valor e categoria.
@@ -22,7 +22,7 @@
 
         Passo a passo
          1.  Clone este repositório ou acesse a pasta do projeto:
-        bash --> cd gerenciador_financeiro
+        bash --> cd Gerenciador_Financeiro_Trilhas
         Uso de Inteligência Artificial
        
          1.Como ajudou: A IA foi utilizada como apoio na estruturação inicial da arquitetura em camadas (lib/ para regras de negócio e bin/ para interface CLI) e na revisão de casos de borda para validação de entradas numéricas.
